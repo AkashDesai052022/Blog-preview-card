@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Figtree", sans-serif;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+body {
+    background-color: #f6d050;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.container {
+    padding: 15px;
+    width: 100%;
+}
+
+.card {
+    background: #fff;
+    max-width: 325px;
+    width: 100%;
+    border: 1px solid black;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 8px 8px 0 #000;
+    margin: auto;
+}
+
+.card-image {
+    padding: 15px 15px 0 15px;
+    border-radius: 16px;
+}
+
+.card-image img {
+    width: 100%;
+    display: block;
+    border-radius: 16px;
+}
+
+.card-content {
+    padding: 1.25rem;
+}
+
+.badge {
+    display: inline-block;
+    background: #f5d04e;
+    color: #000;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.40rem 0.75rem;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+.date {
+    color: #111;
+    font-size: 0.75rem;
+    margin: 0.5rem 0;
+}
+
+.card-content h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.description {
+    font-size: 0.8rem;
+    color: #777;
+    line-height: 1.4;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.author img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.author span {
+    font-size: 0.65rem;
+    font-weight: 600;
+}
